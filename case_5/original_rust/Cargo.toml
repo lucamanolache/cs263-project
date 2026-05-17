@@ -1,0 +1,9 @@
+[package]
+name = "symm"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[dev-dependencies]
+nalgebra = "0.33"

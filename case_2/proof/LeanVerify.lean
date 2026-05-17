@@ -1,0 +1,3 @@
+import LeanVerify.InsertionSort
+import LeanVerify.Quicksort
+import LeanVerify.Equivalence

@@ -1,0 +1,2 @@
+import LeanVerify.Wordle
+import LeanVerify.WordleEquivalence
